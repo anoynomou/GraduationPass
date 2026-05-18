@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="40" height="40">
+  <!-- Graduation cap -->
+  <g id="cap">
+    <path d="M 50 80 L 100 60 L 150 80 L 150 85 L 50 85 Z" fill="#4F46E5" stroke="#4F46E5" stroke-width="2"/>
+    <!-- Cap top -->
+    <circle cx="100" cy="55" r="8" fill="#4F46E5"/>
+    <!-- Tassel -->
+    <line x1="100" y1="63" x2="100" y2="110" stroke="#4F46E5" stroke-width="2"/>
+    <circle cx="100" cy="115" r="5" fill="#4F46E5"/>
+  </g>
+  
+  <!-- Book/scroll -->
+  <g id="scroll">
+    <rect x="60" y="100" width="80" height="60" rx="4" fill="#EEF2F6" stroke="#4F46E5" stroke-width="2"/>
+    <line x1="65" y1="110" x2="135" y2="110" stroke="#4F46E5" stroke-width="1.5"/>
+    <line x1="65" y1="120" x2="135" y2="120" stroke="#4F46E5" stroke-width="1.5"/>
+    <line x1="65" y1="130" x2="135" y2="130" stroke="#4F46E5" stroke-width="1.5"/>
+    <line x1="65" y1="140" x2="120" y2="140" stroke="#4F46E5" stroke-width="1.5"/>
+  </g>
+</svg>
